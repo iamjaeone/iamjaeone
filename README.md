@@ -19,8 +19,6 @@ Shows live CAN traffic, records it to CSV, and sends CAN and UDS messages. Built
 **[Autonomous parking](https://github.com/iamjaeone/autopark)** on an RC car<br>
 The car drives parallel to a wall using one ultrasonic sensor, finds a space, and parks. Uses a moving average filter and derivative control on TC375. Built with one teammate.
 
-<img src="https://raw.githubusercontent.com/iamjaeone/autopark/master/resources/autopark.gif" width="320" alt="RC car driving along a wall, finding a parking space, and backing into it">
-
 ### Tools
 
 C, Python &nbsp;·&nbsp; TriCore, Cortex-R52, Cortex-M7 &nbsp;·&nbsp; AUTOSAR (DaVinci, EB tresos) &nbsp;·&nbsp; TRACE32, oscilloscope
