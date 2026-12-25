@@ -2,13 +2,13 @@
 
 **Quest Global Korea**, Software Engineer, May 2026 to present
 
-- Upgraded the NXP S32N5 SDK in the firmware of four ECUs, in a team of 5. Merged in-house AUTOSAR changes into the new release and debugged boot with TRACE32. All four boot and answer ping over 10BASE-T1S.
-- Brought up safety processor firmware on NVIDIA DRIVE Orin, in a team of 3. Integrated the MCAL drivers and application code, flashed the SoC image from Linux, and debugged on the board with schematics and an oscilloscope.
+- Upgraded the NXP S32N5 SDK in the firmware of four ECUs. Merged in-house AUTOSAR changes into the new release and debugged boot with TRACE32.
+- Brought up safety processor firmware on NVIDIA DRIVE Orin. Integrated the MCAL drivers and application code, flashed the SoC image from Linux, and debugged on the board with schematics and an oscilloscope.
 
 ### Projects
 
 **[OTA update system](https://github.com/iamjaeone/fota-tc375LK)** on Infineon TC375<br>
-Bootloader with an A/B flash layout. It rolls back if an update is interrupted or the new version fails to boot three times. Team of 6; I wrote all the OTA code, including the UDS and CAN TP stack and the Python update tool. Answered a [feedback request from Infineon Technologies AG](https://github.com/iamjaeone/fota-tc375LK/issues/1) on AURIX boot and flash architecture.
+Bootloader with an A/B flash layout. It rolls back if an update is interrupted or the new version fails to boot three times. I wrote all the OTA code, including the UDS and CAN TP stack and the Python update tool. Answered a [feedback request from Infineon Technologies AG](https://github.com/iamjaeone/fota-tc375LK/issues/1) on AURIX boot and flash architecture.
 
 **[MCU drivers](https://github.com/iamjaeone/tc375LK-mcal)** on Infineon TC375<br>
 PWM, ADC, CAN, DIO, PORT, and MCU drivers in C, written from the user manual and AUTOSAR specification without vendor libraries.
