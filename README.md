@@ -8,7 +8,7 @@
 ### Projects
 
 **[OTA update system](https://github.com/iamjaeone/fota-tc375LK)** on Infineon TC375<br>
-Bootloader with an A/B flash layout. It rolls back if an update is interrupted or the new version fails to boot three times. I wrote all the OTA code, including the UDS and CAN TP stack and the Python update tool. Answered a [feedback request from Infineon Technologies AG](https://github.com/iamjaeone/fota-tc375LK/issues/1) on AURIX boot and flash architecture.
+Bootloader with an A/B flash layout. It rolls back if an update is interrupted or the new version fails to boot three times. I wrote all the OTA code, including the UDS and CAN TP stack and the Python update tool. Infineon reached out with positive feedback on the level of integration and asked about a TC4x port ([GitHub issue #1](https://github.com/iamjaeone/fota-tc375LK/issues/1)).
 
 **[MCU drivers](https://github.com/iamjaeone/tc375LK-mcal)** on Infineon TC375<br>
 PWM, ADC, CAN, DIO, PORT, and MCU drivers in C, written from the user manual and AUTOSAR specification without vendor libraries.
