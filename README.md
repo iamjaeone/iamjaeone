@@ -21,4 +21,4 @@ The car drives parallel to a wall using one ultrasonic sensor, finds a space, an
 
 ### Tools
 
-C, Python &nbsp;·&nbsp; TriCore, Cortex-R52, Cortex-M7 &nbsp;·&nbsp; AUTOSAR (DaVinci, EB tresos) &nbsp;·&nbsp; TRACE32, oscilloscope
+C, Python &nbsp;·&nbsp; NXP S32N5, NVIDIA Orin, Infineon TC375 &nbsp;·&nbsp; AUTOSAR (DaVinci, EB tresos) &nbsp;·&nbsp; TRACE32, oscilloscope
