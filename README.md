@@ -2,7 +2,7 @@
 
 **Quest Global Korea**, Software Engineer, May 2026 to present
 
-- Upgraded the NXP S32N5 SDK on four ECUs in 3 weeks of a 2-month contract. Merged in-house AUTOSAR changes into the new release and debugged boot with TRACE32.
+- Upgraded the NXP S32N5 SDK on four ECUs in 3 weeks of a 2-month contract. Merged our own code changes into the new SDK and debugged boot with TRACE32.
 - Brought up safety processor firmware on NVIDIA DRIVE Orin in 2.5 months of a 4-month contract. Integrated the MCAL drivers and application code, flashed the SoC image from Linux, and debugged on the board with schematics and an oscilloscope.
 
 ### Projects
