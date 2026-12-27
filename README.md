@@ -13,7 +13,7 @@ Bootloader with an A/B flash layout. It rolls back if an update is interrupted o
 **[MCU drivers](https://github.com/iamjaeone/tc375LK-mcal)** on Infineon TC375<br>
 PWM, ADC, CAN, DIO, PORT, and MCU drivers in C, written from the user manual and AUTOSAR specification without vendor libraries.
 
-**[CAN and UDS monitor](https://github.com/iamjaeone/can-tool)** in the browser ([demo with simulated data](https://can-tool-demo-five.vercel.app))<br>
+**[CAN and UDS monitor](https://github.com/iamjaeone/can-tool)** in the browser ([demo](https://can-tool-demo-five.vercel.app))<br>
 Shows live CAN traffic, records it to CSV, and sends CAN and UDS messages. Built with React and FastAPI, and works with PCAN and Vector hardware.
 
 **[Autonomous parking](https://github.com/iamjaeone/autopark)** on an RC car<br>
